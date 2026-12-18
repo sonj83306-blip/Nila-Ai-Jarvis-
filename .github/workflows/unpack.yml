@@ -29,6 +29,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f .github/workflows/android-apk.yml
           git add .
           git commit -m "Add NILA Android source files" || echo "No changes"
           git push
